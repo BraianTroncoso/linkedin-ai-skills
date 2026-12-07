@@ -36,9 +36,13 @@ Son **3 archivos de texto** (`.md`, que es simplemente texto plano). Cada uno le
 
 Arriba de esta página, apretá el botón verde **"Code" → "Download ZIP"**, y descomprimí la carpeta. Vas a ver 3 archivos que terminan en `.md` — eso es simplemente texto, se abren con cualquier cosa, no hace falta ningún programa especial.
 
+<p align="center"><img src="./assets/paso1-download-zip.png" alt="Botón Code → Download ZIP en GitHub" width="480" /></p>
+
 ### Paso 2 — Entrá a Claude y arrastrá los 3 archivos
 
 Abrí [claude.ai](https://claude.ai) en tu navegador, iniciá sesión (o creá una cuenta gratis), y arrastrá los 3 archivos `.md` dentro de una conversación nueva, todos juntos — como si le mandaras 3 archivos adjuntos a alguien por mail. Claude va a reconocerlos y te va a empezar a hacer preguntas.
+
+<p align="center"><img src="./assets/paso2-archivos-en-claude.png" alt="Los 3 archivos generadores cargados en una conversación de Claude" width="480" /></p>
 
 ### Paso 3 — Pasale tu CV
 
