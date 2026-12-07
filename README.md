@@ -34,19 +34,15 @@ Son **3 archivos de texto** (`.md`, que es simplemente texto plano). Cada uno le
 
 ### Paso 1 — Descargá los 3 archivos de este repositorio
 
-Arriba de esta página, apretá el botón verde **"Code" → "Download ZIP"**, y descomprimí la carpeta. Ahí vas a tener los 3 archivos `.md`.
-
-> [📸 **CAPTURA AQUÍ** — botón "Code" → "Download ZIP" en GitHub]
+Arriba de esta página, apretá el botón verde **"Code" → "Download ZIP"**, y descomprimí la carpeta. Vas a ver 3 archivos que terminan en `.md` — eso es simplemente texto, se abren con cualquier cosa, no hace falta ningún programa especial.
 
 ### Paso 2 — Entrá a Claude y arrastrá los 3 archivos
 
-Abrí [claude.ai](https://claude.ai) en tu navegador, iniciá sesión (o creá una cuenta gratis), y arrastrá los 3 archivos `.md` dentro de una conversación nueva, todos juntos.
-
-> [📸 **CAPTURA AQUÍ** — los 3 archivos arrastrados dentro del chat de Claude]
+Abrí [claude.ai](https://claude.ai) en tu navegador, iniciá sesión (o creá una cuenta gratis), y arrastrá los 3 archivos `.md` dentro de una conversación nueva, todos juntos — como si le mandaras 3 archivos adjuntos a alguien por mail. Claude va a reconocerlos y te va a empezar a hacer preguntas.
 
 ### Paso 3 — Pasale tu CV
 
-En el mismo mensaje (o apenas Claude te lo pida), adjuntá o pegá tu CV. Claude va a leerlo para sacar tus datos reales: tu nombre, tu experiencia, tus tecnologías o habilidades, tus proyectos, etc.
+En el mismo mensaje (o apenas Claude te lo pida), adjuntá tu CV en PDF — el mismo archivo que ya tenés guardado, por ejemplo algo como `CV_TU_NOMBRE_TU_ROL.pdf`. No hace falta prepararlo de ninguna forma especial. Claude lo va a leer para sacar tus datos reales: tu nombre, tu experiencia, tus tecnologías o habilidades, tus proyectos, etc.
 
 ### Paso 4 — Respondé las preguntas que te haga
 
@@ -60,9 +56,7 @@ Respondé con tranquilidad, como si le contaras a un amigo. No hay respuestas "c
 
 ### Paso 5 — Recibís tus 3 skills, ya personalizadas
 
-Claude te va a devolver **3 bloques de texto**, cada uno ya armado con tus datos reales (no con ejemplos genéricos). Guardalos — son tuyos, para usar las veces que quieras.
-
-> [📸 **CAPTURA AQUÍ** — Claude entregando el bloque de texto final]
+Claude te va a devolver **3 bloques de texto**, cada uno ya armado con tus datos reales (no con ejemplos genéricos ni con `{PLACEHOLDERS}`) — vas a ver tu propio nombre, tu stack, tus proyectos. Guardá cada bloque en un archivo de texto en tu computadora (o en Notas, Google Docs, lo que uses) — son tuyos, para usar las veces que quieras.
 
 ### Paso 6 — Usalos en LinkedIn
 
@@ -73,9 +67,7 @@ Hay dos formas de usar tus skills ya generadas, según lo que tengas:
 1. Instalá el complemento oficial desde [claude.com/claude-in-chrome](https://claude.com/claude-in-chrome) (fijate que el publicador sea **Anthropic**, no otro).
 2. Entrá a LinkedIn con Chrome, abrí el panel de Claude al costado de la página.
 3. Pegá ahí el bloque de texto que te generó Claude (la skill que quieras usar en ese momento).
-4. Pedile en tus palabras lo que necesites, por ejemplo: *"fijate esta oferta y armame la postulación"*, o *"revisá mi feed y decime qué ofertas me convienen"*.
-
-> [📸 **CAPTURA AQUÍ** — el panel de "Claude en Chrome" abierto sobre LinkedIn]
+4. Pedile en tus palabras lo que necesites, por ejemplo: *"fijate esta oferta y armame la postulación"*, o *"revisá mi feed y decime qué ofertas me convienen"*. Vas a ver a Claude leer la página de LinkedIn que tenés abierta y proponerte el texto directamente ahí, en el panel lateral.
 
 **Opción B — Sin complemento, copiando y pegando a mano (funciona con cualquier plan, incluso el gratis)**
 
